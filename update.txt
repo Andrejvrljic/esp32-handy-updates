@@ -1,6 +1,6 @@
-version=3.1
-text=Besseres Wischen, Querformat, Nachtlicht, Updates
-datei=/system/update/app.bin|1699456|e117fbd8253a4446d578af1bbd52e55fd0d2c9da7c9bd3214132e7731986bbfa
+version=3.2
+text=Apps prüfen: fehlende oder kaputte Apps neu laden
+datei=/system/update/app.bin|1699728|de3b34fb7c1592a9e01ae2af61a1d45c304b52400b168481ef8fb7b5e30742b2
 datei=/apps/snake/app.bin|470256|b7ada1d718a5ed32555e08ce435eb2d519f9aa6f2b8567929d0a65e96a63a772
 datei=/apps/snake/info.txt|44|ab05567202c9b768615c8f275e73b9c1e6f9787ff9034827bd69db7731aaf991
 datei=/apps/snake/icon.565|8712|61f4962ea84fd5c0ec2afd9b00ed8d9662cfacb96ca0f43b113efbb46d5956c7
