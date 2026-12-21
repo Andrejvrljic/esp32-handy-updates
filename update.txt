@@ -1,6 +1,6 @@
-version=3.3
-text=Updates zuverlässiger: weniger Speicher, eine Verbindung für alle Dateien
-datei=/system/update/app.bin|1700256|ecbfabf0586edcf5a91247352390219bce4161cd4f7d5363dc048a5cd3fd8b02
+version=3.4
+text=Nach dem Update steht „Update fertig“ in den Einstellungen
+datei=/system/update/app.bin|1700880|54d960dd4a68d9754a6fdb6ff816e353afb083bc1cee2696ca08804069ca185d
 datei=/apps/snake/app.bin|470256|b7ada1d718a5ed32555e08ce435eb2d519f9aa6f2b8567929d0a65e96a63a772
 datei=/apps/snake/info.txt|44|ab05567202c9b768615c8f275e73b9c1e6f9787ff9034827bd69db7731aaf991
 datei=/apps/snake/icon.565|8712|61f4962ea84fd5c0ec2afd9b00ed8d9662cfacb96ca0f43b113efbb46d5956c7
