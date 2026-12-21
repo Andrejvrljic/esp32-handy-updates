@@ -1,6 +1,6 @@
-version=3.4
-text=Nach dem Update steht „Update fertig“ in den Einstellungen
-datei=/system/update/app.bin|1700880|54d960dd4a68d9754a6fdb6ff816e353afb083bc1cee2696ca08804069ca185d
+version=3.5
+text=Nachtlicht: startet nicht mehr nach Stromausfall, Knöpfe gut sichtbar, BOOT-Taste beendet
+datei=/system/update/app.bin|1700944|d857d126af538ec12591b4202650f86d2c2c097a25bbcb8a6f639f0b4feca414
 datei=/apps/snake/app.bin|470256|b7ada1d718a5ed32555e08ce435eb2d519f9aa6f2b8567929d0a65e96a63a772
 datei=/apps/snake/info.txt|44|ab05567202c9b768615c8f275e73b9c1e6f9787ff9034827bd69db7731aaf991
 datei=/apps/snake/icon.565|8712|61f4962ea84fd5c0ec2afd9b00ed8d9662cfacb96ca0f43b113efbb46d5956c7
