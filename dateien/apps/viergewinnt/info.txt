@@ -1,0 +1,3 @@
+name=4 gewinnt
+platz=17
+kennung=343d079b94152b5f
