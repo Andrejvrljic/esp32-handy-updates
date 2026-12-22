@@ -1,6 +1,6 @@
-version=3.7
-text=Nachrichten kommen auch an, wenn der andere aus ist – sie warten im Briefkasten
-datei=/system/update/app.bin|1709488|99312aaa1223fbb4c704be89e394c25bd1a41dcef97e3fc771fbd4eff2088251
+version=3.8
+text=Absturz beim Wischen und Dauer-Neustart behoben (Symbole liegen jetzt im Flash)
+datei=/system/update/app.bin|1710880|da076abb6264bb6c086defabbdbae0684c5909c2e699be0fbc0302c20282ba01
 datei=/apps/nachrichten/app.bin|1342224|e5e36777679763768573ffc37d3996de2ec74d28a46cb157328277478f4a19bf
 datei=/apps/nachrichten/info.txt|50|956139a2b7fd7e244a8f78784f10695851935ae832b038986cb802aed6d8be14
 datei=/apps/bloecke/app.bin|487984|e94f49e2b4f8b9c224b11af28ef0fa27e8b3b03897e7c1e1daf1159fb701f952

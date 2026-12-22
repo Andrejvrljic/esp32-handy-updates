@@ -1,6 +1,6 @@
-version=3.7
-text=Nachrichten kommen auch an, wenn der andere aus ist – sie warten im Briefkasten
-datei=/system/update/app.bin|1709488|99312aaa1223fbb4c704be89e394c25bd1a41dcef97e3fc771fbd4eff2088251
+version=3.8
+text=Absturz beim Wischen und Dauer-Neustart behoben (Symbole liegen jetzt im Flash)
+datei=/system/update/app.bin|1710880|da076abb6264bb6c086defabbdbae0684c5909c2e699be0fbc0302c20282ba01
 datei=/apps/snake/app.bin|470256|b7ada1d718a5ed32555e08ce435eb2d519f9aa6f2b8567929d0a65e96a63a772
 datei=/apps/snake/info.txt|44|ab05567202c9b768615c8f275e73b9c1e6f9787ff9034827bd69db7731aaf991
 datei=/apps/snake/icon.565|8712|61f4962ea84fd5c0ec2afd9b00ed8d9662cfacb96ca0f43b113efbb46d5956c7
