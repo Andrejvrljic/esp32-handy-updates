@@ -1,3 +1,3 @@
 name=Weltraum
 platz=16
-kennung=84e3bd5ea46c9401
+kennung=b8bbf66f665af309

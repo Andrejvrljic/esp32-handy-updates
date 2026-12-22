@@ -1,3 +1,3 @@
 name=2048
 platz=10
-kennung=10b923a8b4cd7d22
+kennung=4b1fc07763c65dbf
