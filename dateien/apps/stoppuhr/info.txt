@@ -1,0 +1,3 @@
+name=Stoppuhr
+platz=14
+kennung=7082fa0f6f85dee7

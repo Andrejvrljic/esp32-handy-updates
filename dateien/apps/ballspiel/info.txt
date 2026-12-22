@@ -1,0 +1,3 @@
+name=Ballspiel
+platz=11
+kennung=50d426b860b0853d
