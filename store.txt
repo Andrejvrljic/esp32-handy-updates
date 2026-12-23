@@ -1,4 +1,4 @@
-version=4.2
+version=4.3
 app=/apps/sudoku|Sudoku|Spiele|20|Zahlenrätsel in drei Stufen. Jedes Rätsel hat genau eine Lösung. Mit Bestzeiten und Spielstand.
 datei=/apps/sudoku/app.bin|560208|37892c8e8223e9a206e878f95b7bc7ef290c23aaa2d6e523b4fb44c6e693e4d1
 datei=/apps/sudoku/icon.565|8712|c6d5158d35fbc97a2f654a4a4c2d163f2fc6f7b1f23322aae998d88abe170310

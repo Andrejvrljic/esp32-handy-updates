@@ -1,8 +1,8 @@
-version=4.2
-text=App Store lädt Apps viel schneller und macht bei Abbrüchen an der gleichen Stelle weiter. Updates laden auch schneller.
-datei=/system/update/app.bin|1791632|6749b235faf9aa94b41853b94deb344b71e7e2b048a1c93754402f5ab74945c0
-datei=/apps/store/app.bin|1300992|350c26d22970d192c27908259ae0d6d9900e45e134060e236dd0189935dfd4f5
-datei=/apps/store/info.txt|49|1a0f5d8a7318945dbd1d454f3e0bddabba6d54ac74527c4d030a3e40e6614345
+version=4.3
+text=App Store repariert: Apps laden klappt wieder. Bei Fehlern steht jetzt der genaue Grund da.
+datei=/system/update/app.bin|1791632|a269597d564020874ffd72858f5bed3044dc34d9f2b9b82b25797c4dd90ced0b
+datei=/apps/store/app.bin|1301744|8b3b139c0236af9f5b18a81e88126b394bc0efa64a6d48bb4e03c441ab01e435
+datei=/apps/store/info.txt|49|f0ec6765e0af8fd380879e4709b323ab84f780d59260477c8655b8d41b22ac45
 datei=/apps/nachrichten/app.bin|1393600|61a99a99faf6585fe0547d2b214bfc3a470760135467a840fc79e1ff06cd11ae
 datei=/apps/nachrichten/info.txt|50|2dbf15f100baaefb98c6f8223874b90bdb49df8ab600a327c836e3efca6bd734
 datei=/apps/bloecke/app.bin|511024|53adbf65e1eb5a4c35076d2fb018a6cfcd405be3342a8a724bd52224627f9e37
