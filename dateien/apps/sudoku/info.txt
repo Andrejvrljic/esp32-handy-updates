@@ -1,0 +1,3 @@
+name=Sudoku
+platz=20
+kennung=6e4d9156551fe8f3

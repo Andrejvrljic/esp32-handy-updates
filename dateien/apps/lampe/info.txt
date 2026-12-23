@@ -1,0 +1,3 @@
+name=Taschenlampe
+platz=26
+kennung=d02c85e2e8be445a

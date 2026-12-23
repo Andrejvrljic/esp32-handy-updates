@@ -1,0 +1,3 @@
+name=Würfel
+platz=25
+kennung=e34460451e3c50d0
