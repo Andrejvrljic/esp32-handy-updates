@@ -1,3 +1,3 @@
-version=5.1
-text=Waveshare: Mediathek mit Millionen Liedern (ohne Konto) und Radio, Videos jetzt mit Ton
-datei=/system/update/app.bin|2977648|3798a9afe2ba8d94b1628d5d947cf04132e51206d19cd4dadec15ffd62933349
+version=5.2
+text=Waveshare: YouTube schauen (Videos laden und abspielen), Schutz bei Abstuerzen
+datei=/system/update/app.bin|3385408|4a5bda11c8113965025d1d56d8a9fcf84c8239101ae0422c21e1d923f70d860b
