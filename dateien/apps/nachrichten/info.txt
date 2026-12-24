@@ -1,3 +1,3 @@
 name=Nachrichten
 platz=8
-kennung=3c12af8da6c4209d
+kennung=ffb2d80091d0cd44

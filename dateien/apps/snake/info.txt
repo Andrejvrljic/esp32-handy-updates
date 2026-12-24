@@ -1,3 +1,3 @@
 name=Snake
 platz=1
-kennung=f8adb53b9ada8c52
+kennung=3594b69f645b5921

@@ -1,3 +1,3 @@
 name=Minen
 platz=12
-kennung=8683c7827cba94e5
+kennung=8533a041e382fcbd
