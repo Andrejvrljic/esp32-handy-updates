@@ -1,3 +1,3 @@
-version=5.3
-text=Waveshare: Akku-Anzeige oben neben der Uhr (Prozent und Laden), YouTube schauen
-datei=/system/update/app.bin|3399872|63e7108606b018f9b0c0208d2c17b167d22d105be6170842851be21e2ad08c26
+version=5.4
+text=Waveshare: YouTube ohne Herunterladen (fluessiger), 3 Sek. Taste = Aus mit wenig Strom, stabileres WLAN
+datei=/system/update/app.bin|3430992|be1ab060c73bdafbaf0b3f7816ab3f99a4742eebb3d57ef1d7bab6b10eb942ad
