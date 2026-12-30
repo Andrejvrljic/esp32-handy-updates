@@ -1,3 +1,3 @@
-version=5.4
-text=Waveshare: YouTube ohne Herunterladen (fluessiger), 3 Sek. Taste = Aus mit wenig Strom, stabileres WLAN
-datei=/system/update/app.bin|3430992|be1ab060c73bdafbaf0b3f7816ab3f99a4742eebb3d57ef1d7bab6b10eb942ad
+version=5.5
+text=Waveshare: Lademodus (Einstellungen > Geraet), YouTube mit deutscher Tonspur, sparsameres WLAN
+datei=/system/update/app.bin|3431904|0500c5d1b8ca2daf59fb8427b59b1e7a3cc6998669cbae17e5966b531a5035db
